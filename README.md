@@ -1,17 +1,26 @@
 # rgbcolorQ
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-RGB color quiz game.
+RGB色づくりクイズ rgbcolorQ
 
-## Features
-- Mix the three primary colors (red, green, blue) to create the target color
-- 8-step color intensity control (0-F in hexadecimal)
-- Randomly generated target colors
-- Shows the target color and the current color being mixed
-- Displays the score (question number)
+**Live demo**: https://code4fukui.github.io/rgbcolorQ/
 
-## Usage
-The game starts automatically when the page loads. Adjust the RGB sliders to match the target color. The game will automatically move to the next random color once the correct color is achieved.
+## Technology Stack
+
+**Browser modules (ES imports):**
+
+- [`rnd.js`](https://js.sabae.cc/rnd.js)
+- [`RandomMT.js`](https://code4fukui.github.io/RandomMT/RandomMT.js)
+
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/rgbcolorQ/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
